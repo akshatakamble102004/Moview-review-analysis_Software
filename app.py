@@ -6,9 +6,9 @@ from flask import Flask, render_template_string, request, flash, redirect, url_f
 app = Flask(__name__)
 app.secret_key = os.environ.get('SECRET_KEY', 'movie_review_analysis_secret_key_2026')
 
-# Load model and vectorizer
-model = pickle.load(open('model.pkl', 'rb'))
-vectorizer = pickle.load(open('vectorizer.pkl', 'rb'))
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+model = pickle.load(open(os.path.join(BASE_DIR, 'model.pkl'), 'rb'))
+vectorizer = pickle.load(open(os.path.join(BASE_DIR, 'vectorizer.pkl'), 'rb'))
 
 HTML_TEMPLATE = """<!DOCTYPE html>
 <html lang="en">

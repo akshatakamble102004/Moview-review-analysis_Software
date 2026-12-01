@@ -1,0 +1,12 @@
+[project]
+name = "movie-review-sentiment"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.1.1",
+    "gunicorn>=23.0.0",
+    "numpy>=1.26.4",
+    "scikit-learn>=1.5.1",
+    "scipy>=1.13.1",
+    "joblib>=1.5.3",
+]
